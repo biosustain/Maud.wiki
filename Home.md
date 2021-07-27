@@ -1,12 +1,6 @@
-Welcome to the enzymeKAT wiki!
+Welcome to the Maud wiki!
 
-This is a place for writing down things like
-
-- development best practices
-- roadmaps
-- specifications of features that aren't yet ready to be coded up
-
-For reference the Stan repository has a [nice and relatively mature wiki](https://github.com/stan-dev/stan/wiki).
+This is a place for recording how to develop Maud. For how to use Maud, see the [documentation website](https://maud-metabolic-models.readthedocs.io/en/latest/).
 
 ## Issues
 If you have an idea for something to change about enzymeKAT, please add it to the [list of issues](https://github.com/biosustain/enzymeKAT/issues). 
