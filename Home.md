@@ -1,10 +1,79 @@
-Welcome to the Maud wiki!
 
-This is a place for recording how to develop Maud. For how to use Maud, see the [documentation website](https://maud-metabolic-models.readthedocs.io/en/latest/).
+Contributing to Maud
+====================
 
-## Issues
-If you have an idea for something to change about Maud, please add it to the [list of issues](https://github.com/biosustain/enzymeKAT/issues). 
+This document explains how you can contribute to Maud.
 
-If your idea is for a new feature, consider adding the 'enhancement' tag and adding your issue to the [enhancements project](https://github.com/biosustain/Maud/projects/4) as this will make it easier to compare and prioritise with other similar ideas.
 
-If your idea is that you have noticed a bug, then attach the 'bug' tag. Your issue should then automatically be added to the [bug tracker project](https://github.com/biosustain/Maud/projects/3). A really important step towards fixing bugs is reliably reproducing them, so it's great if your bug report can go into as much detail as possible about about how you unearthed it.
+Reporting bugs and making feature requests
+------------------------------------------
+
+If you find a bug in Maud or would like to request a new feature, consider
+adding to the `issues list <https://github.com/biosustain/Maud/issues>`_. Bugs
+should get the red :code:`bug` label and features the turquoise
+:code:`enhancement` label.
+
+
+Contributing code changes
+-------------------------
+
+If you want to add a new feature or fix a bug yourself, the first step is to
+clone the code. If you have ssh access to the `Maud github repository
+<https://github.com/biosustain/Maud>`_, you can clone it by running
+
+.. code:: bash
+
+          git clone git@github.com:biosustain/Maud.git
+
+Next, check out a new branch
+
+.. code:: bash
+
+          git checkout -b descriptive_branch_name
+
+When you are happy with your changes, commit them to your new branch and then
+push it to github
+
+.. code:: bash
+
+          git commit -m "Short description of the changes I've made"
+          git push
+
+Finally, use the online github interface to make a new pull request from your
+branch, complete with a longer description.
+
+At least one approving review is required before a pull request can be
+merged. You can make your reviewers' lives a lot easier by adding as much
+detailed commentary as possible, referring to existing issues where appropriate
+and keeping your pull requests small and logically distinct.
+
+
+Running tests locally
+---------------------
+
+You will need to have the following python packages installed in order to run
+Maud's tests locally
+
+* `tox <https://tox.readthedocs.io/en/latest/>`_
+* `black <https://github.com/psf/black>`_
+* `flake8 <http://flake8.pycqa.org/en/latest/>`_
+* `isort <https://github.com/timothycrosley/isort>`_
+
+Follow the links for installation instructions - they are mostly
+
+.. code:: bash
+
+          pip install <package_name>
+
+To run the tests locally, run the command
+
+.. code:: bash
+
+          tox
+
+To painlessly ensure that your code complies with black and isort's guidelines,
+you can run this reformatting command:
+
+.. code:: bash
+
+          make qa
