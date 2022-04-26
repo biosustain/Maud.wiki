@@ -1,8 +1,4 @@
-
-Contributing to Maud
-====================
-
-This document explains how you can contribute to Maud.
+This page explains how you can contribute to Maud.
 
 
 Reporting bugs and making feature requests
